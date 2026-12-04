@@ -45,4 +45,9 @@ public class Library {
 
         System.out.println("Item not found!");
     }
+
+    // Developer 2: Count total library items
+    public void countItems() {
+        System.out.println("Total items in library: " + items.size());
+    }
 }
