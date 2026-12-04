@@ -10,6 +10,7 @@ public class Library {
     public void addItem(LibraryItem item) {
         items.add(item);
         System.out.println("Item added successfully!");
+        System.out.println("Updated directly from GitHub!");
     }
 
     public void displayAllItems() {
