@@ -45,4 +45,19 @@ public class Library {
 
         System.out.println("Item not found!");
     }
+    public void searchItem(String title) {
+    boolean found = false;
+
+    for (LibraryItem item : items) {
+        if (item.getTitle().equalsIgnoreCase(title)) {
+            System.out.println("Item Found!");
+            item.displayDetails();
+            found = true;
+        }
+    }
+
+    if (!found) {
+        System.out.println("Item not found!");
+    }
+}
 }
